@@ -1,0 +1,30 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "distance_km",
+      "prep_time_min",
+      "traffic_level",
+      "rain"
+    ],
+    "data": [
+      [
+        5.74,
+        30,
+        1,
+        0
+      ],
+      [
+        10.97,
+        16,
+        3,
+        1
+      ],
+      [
+        8.21,
+        27,
+        2,
+        1
+      ]
+    ]
+  }
+}

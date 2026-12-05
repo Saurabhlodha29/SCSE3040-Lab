@@ -1,0 +1,10 @@
+{
+  "registered_model_name": "SCSE3040_P07_DeliveryTimeRegressor",
+  "promoted_version": "1",
+  "run_id": "b8dd7dc8695448f4ac57a86e65e541a7",
+  "stage": "Production",
+  "serving_port": 5001,
+  "tracking_uri": "sqlite:///C:/Users/saura/OneDrive/Desktop/MLOps/SCSE3040-Lab/P07-serving/mlflow.db",
+  "model_uri_to_serve": "models:/SCSE3040_P07_DeliveryTimeRegressor/Production",
+  "experiment_name": "SCSE3040_P07_Model_Serving"
+}
